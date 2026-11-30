@@ -6,7 +6,7 @@ Muestra las 16 selecciones y permite cambiar sus nombres desde el menu. Pide la 
 
 Para usarlo, abre el programa y córrelo desde tu editor o consola. En el menú principal elige 1 para cambiar selecciones, 2 para simular el mundial, 3 para ver simulaciones guardadas o 4 para salir. Durante la simulación se ingresa los minutos, 1 o 2 para el ganador, presionando Enter para avanzar. Ingresa solo números enteros cuando se pidan, el archivo donde se guardan los datos se crea solo al guardar la primera simulación y las siguientes se van agregando.
 
-Usa random (random.randint()) para generar los goles del ganador y del perdedor en cada partido, y os (os.path.exists()) para comprobar si ya existe el archivo de simulaciones antes de leerlo y evitar errores si aun no hay nada guardado.
+Usa random (random.randint()) para generar los goles del ganador y del perdedor en cada partido, y os (os.path.exists()) para comprobar si ya existe el archivo de simulaciones antes de leerlo y evitar errores si aun no hay nada guardado al igual que (os.path.abspath() que convierte la ruta del programa, (_file_) obtiene la ruta de donde esta el programa, (os.path.dirname() que quita el nombre del .py de la ruta para que busque en la carpeta donde se encuentra todo y el (os.path.join)() que une la ruta y el nombre del archivo para que quede completa
 
 ## Algoritmo
 Estado Inicial: 16 selecciones e historial vacio
