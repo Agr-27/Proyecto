@@ -1,0 +1,19 @@
+----------------------------------------------
+SIMULACION DE MUNDIAL | CAMPEON: Brasil
+----------------------------------------------
+Octavos | Brasil | Francia | 4-2 | Brasil | 
+Octavos | Argentina | Alemania | 1-0 | Argentina | 
+Octavos | España | Inglaterra | 1-0 | España | 
+Octavos | Portugal | Belgica | 4-3 | Portugal | 
+Octavos | Paises Bajos | Italia | 5-0 | Paises Bajos | 
+Octavos | Croacia | Uruguay | 5-2 | Croacia | 
+Octavos | Mexico | Estados Unidos | 2-1 | Mexico | 
+Octavos | Japon | Marruecos | 2-0 | Japon | 
+Cuartos | Brasil | Argentina | 3-2 | Brasil | 
+Cuartos | España | Portugal | 5-2 | España | 
+Cuartos | Paises Bajos | Croacia | 5-3 | Paises Bajos | 
+Cuartos | Mexico | Japon | 1-0 | Mexico | 
+Semis | Brasil | España | 4-3 | Brasil | 
+Semis | Paises Bajos | Mexico | 3-2 | Paises Bajos | 
+Final | Brasil | Paises Bajos | 4-1 | Brasil | 
+
