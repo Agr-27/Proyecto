@@ -230,7 +230,8 @@ def cambiar_selecciones():
     participantes
     devuelve: nada
     """
-    while True:
+    continuar = True
+    while continuar:
         limpiar_pantalla()
         print("Selecciones Participantes:\n")
         for i in range(len(SELECCIONES)):
@@ -239,7 +240,7 @@ def cambiar_selecciones():
         numero = int(input("\nIngresa el numero de la seleccion que deseas "
                            "cambiar (1-16) o 0 para volver: "))
         if numero == 0:
-            break
+            continuar = False
         elif 1 <= numero <= 16:
             nuevo_equipo = input("Ingresa el nombre de la nueva seleccion: ")
             SELECCIONES[numero - 1] = nuevo_equipo
@@ -247,7 +248,7 @@ def cambiar_selecciones():
 
             otra = input("\nQuieres cambiar otra seleccion? (s/n): ").lower()
             if otra != "s":
-                break
+                continuar = False
         else:
             print("\nNumero invalido. Intenta de nuevo.")
             input("Presiona Enter para continuar...")
@@ -294,7 +295,8 @@ def leer_simulaciones():
 """
 
 # menu principal
-while True:
+continuar = True
+while continuar:
     limpiar_pantalla()
     print("--- SIMULADOR DE MUNDIAL ---")
     print("Elige que quieres hacer a continuacion")
@@ -318,7 +320,7 @@ while True:
     elif opcion == 4:
         limpiar_pantalla()
         print("---- Gracias por usar el simulador ----".upper())
-        break
+        continuar = False
     else:
         print("Opcion no valida, intentalo de nuevo")
         input("\nPresiona Enter para volver al menu...")
