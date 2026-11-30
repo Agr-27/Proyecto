@@ -9,10 +9,17 @@ Para usarlo, abre el programa y córrelo desde tu editor o consola. En el menú 
 Usa random (random.randint()) para generar los goles del ganador y del perdedor en cada partido, y os (os.path.exists()) para comprobar si ya existe el archivo de simulaciones antes de leerlo y evitar errores si aun no hay nada guardado.
 
 ## Algoritmo
-Entrada: Solicitar que se ingresen 16 países (cualquiera)
-
-El programa acomodara aleatoriamente los enfrentamientos entre estos países
-Se solicitará al usuario escoger un ganador (el sistema asignará el resultado automáticamente con un rango máximo de 5 goles por selección)
-Dependiendo los resultdos seran las estadísticas proyectadas al final de la simulacion (PG, PE, P, GF, GC, DG, PT y F)
-
-Salida: Se desplegará en la consola los resultados
+Estado Inicial: 16 selecciones e historial vacio
+  repetir mientras opcion != 4:
+    mostrar menu y leer opcion
+    si opcion == 1:
+      mostrar selecciones y permitir cambiar nombres
+    si opcion == 2:
+      pedir duracion de los partidos por fase
+      jugar octavos, cuartos, semifinales y final eligiendo ganador y generando goles
+      mostrar historial, campeon y guardar simulacion
+    si opcion == 3:
+      mostrar simulaciones guardadas si existen
+    si opcion == 4:
+      despedirse y salir
+Estado Final: simulacion terminada
