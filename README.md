@@ -1,10 +1,12 @@
 # Proyecto Clasificación Mundial de Futbol
 
-"El proyecto Clasificación Mundial de Fútbol tiene como objetivo organizar de forma exacta y precisa el desempeño deportivo de 16 selecciones nacionales en el torneo. La Copa Mundial requiere un control preciso del rendimiento en cada encuentro para determinar qué equipos avanzan a las siguientes fases y resolver posibles empates basándose en las estadísticas registradas por cada selección, lo que permite a cualquier lector ver detalladamente el rendimiento de la selección durante el torneo de forma que cualquiera lo pueda comprender.
+Simula un torneo de eliminación directa de 16 selecciones, donde tu eliges al ganador de cada partido y se generan los marcadores y se guarda el historial de los torneos en un archivo de texto.
 
-El programa se ejecuta en la terminal usando Python. Calcula automáticamente las posiciones del grupo y compara los resultados obtenidos por cada selección. Al finalizar la fase de grupos o el torneo, se desplegará una tabla con todos los datos de las selecciones que permitirá guardar la información registrada.
+Muestra las 16 selecciones y permite cambiar sus nombres desde el menu. Pide la duracion de cada partido y juega fase por fase, pidiendo elegir entre el equipo 1 o 2 y generando goles aleatorios. Al terminar cada fase muestra los clasificados y el total de minutos, al final muestra el historial, al campeon y lo guarda en un archivo de texto donde puedes ver las simulaciones guardadas.
 
-Para lograr un control claro y preciso, el sistema organiza a las 16 selecciones de forma que se puedan evaluar por: Nombre de la selección, Partidos Jugados (PJ), Partidos Ganados (PG), Partidos Empatados (PE), Partidos Perdidos (PP), Goles a Favor (GF), Goles en Contra (GC), Diferencia de Goles (DG), Puntos Totales Obtenidos (PT) y Fase a la que llegaron (F)."
+Para usarlo, abre el programa y córrelo desde tu editor o consola. En el menú principal elige 1 para cambiar selecciones, 2 para simular el mundial, 3 para ver simulaciones guardadas o 4 para salir. Durante la simulación se ingresa los minutos, 1 o 2 para el ganador, presionando Enter para avanzar. Ingresa solo números enteros cuando se pidan, el archivo donde se guardan los datos se crea solo al guardar la primera simulación y las siguientes se van agregando.
+
+Usa random (random.randint()) para generar los goles del ganador y del perdedor en cada partido, y os (os.path.exists()) para comprobar si ya existe el archivo de simulaciones antes de leerlo y evitar errores si aun no hay nada guardado.
 
 ## Algoritmo
 Entrada: Solicitar que se ingresen 16 países (cualquiera)
