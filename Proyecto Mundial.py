@@ -24,6 +24,10 @@ SELECCIONES = [
 # matriz para guardar el historial de todos los partidos
 historial = []
 
+# Carpeta donde esta esta el archivo y ruta completa 
+CARPETA = os.path.dirname(os.path.abspath(__file__))
+ARCHIVO_HISTORIAL = os.path.join(CARPETA, "historial_mundial.txt")
+
 """
 ================== funciones de simulacion  ===================================
 """
@@ -261,7 +265,7 @@ def guardar_simulacion(matriz, campeon):
     agrega la simulacion al archivo historial_mundial.txt
     devuelve: nada
     """
-    with open("historial_mundial.txt", "a", encoding="utf-8") as archivo:
+    with open(ARCHIVO_HISTORIAL, "a", encoding="utf-8") as archivo:
         archivo.write("----------------------------------------------\n")
         archivo.write(f"SIMULACION DE MUNDIAL | CAMPEON: {campeon}\n")
         archivo.write("----------------------------------------------\n")
@@ -283,8 +287,8 @@ def leer_simulaciones():
     archivo no existe avisa que no hay simulaciones
     devuelve: nada
     """
-    if os.path.exists("historial_mundial.txt"):
-        with open("historial_mundial.txt", "r", encoding="utf-8") as archivo:
+    if os.path.exists(ARCHIVO_HISTORIAL):
+        with open(ARCHIVO_HISTORIAL, "r", encoding="utf-8") as archivo:
             print(archivo.read())
     else:
         print("\nNo hay simulaciones guardadas")
