@@ -10,6 +10,7 @@ Usa random (random.randint()) para generar los goles del ganador y del perdedor 
 
 ## Algoritmo
 Estado Inicial: 16 selecciones e historial vacio
+
   repetir mientras opcion != 4:
     mostrar menu y leer opcion
     si opcion == 1:
@@ -22,4 +23,5 @@ Estado Inicial: 16 selecciones e historial vacio
       mostrar simulaciones guardadas si existen
     si opcion == 4:
       despedirse y salir
+      
 Estado Final: simulacion terminada
