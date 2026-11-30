@@ -13,18 +13,14 @@ Estado Inicial: 16 selecciones e historial vacio
 
   repetir mientras opcion != 4:
     mostrar menu y leer opcion
-    
     si opcion == 1:
       mostrar selecciones y permitir cambiar nombres
-      
     si opcion == 2:
       pedir duracion de los partidos por fase
       jugar octavos, cuartos, semifinales y final eligiendo ganador y generando goles
       mostrar historial, campeon y guardar simulacion
-      
     si opcion == 3:
       mostrar simulaciones guardadas si existen
-      
     si opcion == 4:
       despedirse y salir
       
