@@ -12,6 +12,7 @@ Usa random (random.randint()) para generar los goles del ganador y del perdedor 
 Estado Inicial: 16 selecciones e historial vacio
 
   repetir mientras opcion != 4:
+  
     mostrar menu y leer opcion
     
     si opcion == 1:
